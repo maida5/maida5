@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 <!-- credit to Bill Eager for textbox generation  -->
 <p align="center">
-   <img src="./assets/textbox.gif" alt="Hi, Im Maida!
+   <img src="./assets/textbox.gif" width="500" alt="Hi, Im Maida!
    I'm a student at Hunter College studying Computer Science, graduating Spring 2027.
    I love learning new languages! Im currently studying Japanese, and I plan to self study linguistics!
    Thanks for visiting my profile!
