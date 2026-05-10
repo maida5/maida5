@@ -1,4 +1,4 @@
-## Hi there 👋
+<!-- ## Hi there 👋 -->
 
 <!--
 **maida5/maida5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- credit to Bill Eager for textbox generation  -->
+<p align="center">
+   <img src="./assets/textbox.gif" alt="Hi, Im Maida!
+   I'm a student at Hunter College studying Computer Science, graduating Spring 2027.
+   I love learning new languages! Im currently studying Japanese, and I plan to self study linguistics!
+   Thanks for visiting my profile!
+   :) [PAUSE]"/>
+</p>
